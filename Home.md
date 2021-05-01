@@ -1,1 +1,1 @@
-For wiki, see [the official documentations site](https://mscloaderpro.github.io/docs/).
+For wiki, see [the official documentations site](https://mscloaderpro.github.io/docs/ on GitHub).
